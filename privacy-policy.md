@@ -25,9 +25,9 @@ Your profile, daily summaries (up to one year), focuses and a record of which fi
 are stored only on your iPhone, left out of device backups, and not stored in iCloud.
 
 ## Sharing
-Olovia sends nothing anywhere. It has no analytics, advertising or tracking tools. If you use the
-Share button on a finding, you choose where that text goes. Links to research sources open in your
-browser, where that website's privacy policy applies.
+Olovia does not share your data. It has no share or export feature, sends nothing anywhere, and has
+no analytics, advertising or tracking tools. Links to research sources and to this policy open in
+your browser, where that website's privacy policy applies.
 
 ## Your choices
 - Turn off access at any time in Settings → Apps → Health → Data Access & Devices.
