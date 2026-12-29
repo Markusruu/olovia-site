@@ -1,0 +1,40 @@
+# Olovia Privacy Policy
+
+Effective date: 29 December 2026
+
+Olovia is a wellbeing app for iPhone. It has no accounts and no server. The developer does not
+collect, receive or sell any of your data.
+
+## What Olovia reads
+With your permission, Olovia reads these from Apple Health:
+sleep, heart rate, heart rate variability, resting and walking heart rate, heart rate recovery,
+cardio fitness (VO₂ max), respiratory rate, sleeping wrist temperature, steps, active and resting
+energy, exercise minutes, workouts and workout effort. If you choose, it also reads your date of
+birth, sex, height and weight to fill in your profile.
+
+Olovia only reads from Apple Health. It never writes to it.
+
+## What you enter
+Birth year, height, weight, biological sex (optional), units, activity level and wellbeing goals.
+
+## How it is used
+Only to calculate the scores, findings, trends and suggestions shown in the app, on your iPhone.
+
+## Where it is kept, and for how long
+Your profile, daily summaries (up to one year), focuses and a record of which findings were shown
+are stored only on your iPhone, left out of device backups, and not stored in iCloud.
+
+## Sharing
+Olovia sends nothing anywhere. It has no analytics, advertising or tracking tools. If you use the
+Share button on a finding, you choose where that text goes. Links to research sources open in your
+browser, where that website's privacy policy applies.
+
+## Your choices
+- Turn off access at any time in Settings → Apps → Health → Data Access & Devices.
+- Delete the app to delete everything Olovia stored. Your Apple Health data is not affected.
+
+## Not a medical device
+Olovia offers general wellness information. It does not diagnose or treat any condition.
+
+## Changes and contact
+Changes are posted on this page. Questions: olovia.support@gmail.com
