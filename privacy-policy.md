@@ -22,12 +22,13 @@ Only to calculate the scores, findings, trends and suggestions shown in the app,
 
 ## Notifications
 Notifications are optional. If you turn them on, Olovia checks new Apple Health data in the
-background and your iPhone creates the notification itself. It says only that something is new,
-with no health details. No server is involved. You can turn them off in Olovia's Settings.
+background and your iPhone creates the notification itself. It names the new finding or pattern,
+for example that your resting heart rate is up, but never your numbers. Anyone who can see your
+lock screen can read it unless your iPhone hides notification previews. No server is involved. You can turn them off in Olovia's Settings.
 
 ## Where it is kept, and for how long
-Your profile, daily summaries (up to one year), focuses and a record of which findings were shown or announced
-are stored only on your iPhone, left out of device backups, and not stored in iCloud.
+Your profile, daily summaries (up to one year), focuses, a record of which findings were shown or announced, and
+the daily values the current day's findings were made from are stored only on your iPhone, left out of device backups, and not stored in iCloud.
 
 ## Sharing
 Olovia does not share your data. It has no share or export feature, sends nothing anywhere, and has
