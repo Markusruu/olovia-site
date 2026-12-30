@@ -1,9 +1,9 @@
 # Olovia Privacy Policy
 
-Effective date: 29 December 2026
+Effective date: 30 December 2026
 
-Olovia is a wellbeing app for iPhone. It has no accounts and no server. The developer does not
-collect, receive or sell any of your data.
+Olovia is a wellbeing app for iPhone. It has no accounts and no server. The app does not send your
+data to the developer or anyone else.
 
 ## What Olovia reads
 With your permission, Olovia reads these from Apple Health:
@@ -28,6 +28,9 @@ are stored only on your iPhone, left out of device backups, and not stored in iC
 Olovia does not share your data. It has no share or export feature, sends nothing anywhere, and has
 no analytics, advertising or tracking tools. Links to research sources and to this policy open in
 your browser, where that website's privacy policy applies.
+
+If you test a beta through TestFlight, Apple shares crash reports and the feedback you send with the
+developer.
 
 ## Your choices
 - Turn off access at any time in Settings → Apps → Health → Data Access & Devices.
