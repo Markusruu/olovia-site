@@ -20,8 +20,13 @@ Birth year, height, weight, biological sex (optional), units, activity level and
 ## How it is used
 Only to calculate the scores, findings, trends and suggestions shown in the app, on your iPhone.
 
+## Notifications
+Notifications are optional. If you turn them on, Olovia checks new Apple Health data in the
+background and your iPhone creates the notification itself. It says only that something is new,
+with no health details. No server is involved. You can turn them off in Olovia's Settings.
+
 ## Where it is kept, and for how long
-Your profile, daily summaries (up to one year), focuses and a record of which findings were shown
+Your profile, daily summaries (up to one year), focuses and a record of which findings were shown or announced
 are stored only on your iPhone, left out of device backups, and not stored in iCloud.
 
 ## Sharing
